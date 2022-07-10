@@ -1,0 +1,1 @@
+Test - Creating new page in wiki 
