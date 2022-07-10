@@ -1,1 +1,1 @@
-All Rights reserved :)
+.
